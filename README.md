@@ -45,19 +45,6 @@ Full-stack developer building web apps end to end with **Django**, **React**, an
 **Key Concepts**
 Responsive Design • Component Architecture • State Management • REST APIs • JWT Authentication • Docker & Self-Hosting • Testing & QA
 
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-trophies.vercel.app/?username=morrowchristian&theme=radical&no-frame=true&margin-w=15&margin-h=15" alt="GitHub Trophies" />
-</div>
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=morrowchristian&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&show=streak" alt="GitHub Stats (includes streak)" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=morrowchristian&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</div>
-
 ### 🐍 My Contribution Snake
 
 <div align="center">
@@ -75,6 +62,10 @@ Responsive Design • Component Architecture • State Management • REST APIs 
 </div>
 
 ### 🚀 Featured Projects
+
+9 projects, 5 live demos — every featured project below runs live, no setup needed.
+
+
 
 - **Business Website Template**
   Reusable Astro + Tailwind component template for small business sites — 15 components with a live explorer and a complete example site.
